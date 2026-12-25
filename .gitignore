@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# 本地携带的运行时（FFmpeg 等二进制不进入仓库）
+windows-runtime/
+runtime/
+
+# 本地构建产物
+build/
+dist/
+*.spec
